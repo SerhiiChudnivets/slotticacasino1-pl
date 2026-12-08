@@ -24,7 +24,7 @@
       "heroBadge": "Slottica Casino – Turnieje i Loterie Codziennie",
       "ctaText": "Odbierz Bonus",
       "tagline": "300% + 30 DARMOWYCH SPINÓW",
-      "heroImage": "/uploads/slottica-casino-page-baner.webp",
+      "heroImage": "/uploads/slottica-casino-login-page.webp",
       "template": "homepage",
       "isHomepage": false,
       "order": 0,
@@ -62,31 +62,31 @@
       "bonuses": [
         {
           "link": "/play/",
-          "logo": "/uploads/31e155d59b7f6d26be4378dfddcb19ab.webp",
+          "logo": "/uploads/84b8bb6efb01f9fe942a68455c4a62db.webp",
           "name": "300% + 30 Darmowych Spinów",
           "Name": "300% + 30 Darmowych Spinów",
-          "logo_alt": "Weekly Bonus"
-        },
-        {
-          "link": "/play/",
-          "logo": "/uploads/c5741637ac2c319b7953cf7b8b4d8a3d.webp",
-          "name": "Do 87 zł za Aplikację",
-          "Name": "Do 87 zł za Aplikację",
-          "logo_alt": "Sport Bonus"
-        },
-        {
-          "link": "/play/",
-          "logo": "/uploads/85f7c06258af2a32384294eadea85dd1.webp",
-          "name": "25 FS za Bota Telegram",
-          "Name": "25 FS za Bota Telegram",
           "logo_alt": "Welcome Bonus"
         },
         {
           "link": "/play/",
-          "logo": "/uploads/22c2105fe50e3ff19cf7dcebe4fde551.webp",
+          "logo": "/uploads/ac7e9cfbff64af271c1b585bbbb96a1d.webp",
+          "name": "Do 87 zł za Aplikację",
+          "Name": "Do 87 zł za Aplikację",
+          "logo_alt": "Reload Bonus"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/ecc8727428ea72bf8a936a083ccaebe8.webp",
+          "name": "25 FS za Bota Telegram",
+          "Name": "25 FS za Bota Telegram",
+          "logo_alt": "Weekly Bonus"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/e8e32e9f5bba4b2b960098a8e5b37406.webp",
           "name": "220 zł za Poleconego Znajomego",
           "Name": "220 zł za Poleconego Znajomego",
-          "logo_alt": "Weekly Bonus"
+          "logo_alt": "Cashback Bonus"
         }
       ],
       "faq": [],
@@ -101,7 +101,7 @@
       "popup_logo": "/uploads/slottica-logo.svg",
       "hero_title": "Slottica Casino",
       "hero_subtitle": "GRAJ, WYGRYWAJ, ODBIERAJ NAGRODY",
-      "hero_image": "/uploads/slottica-casino-page-baner.webp",
+      "hero_image": "/uploads/slottica-casino-login-page.webp",
       "seo_title": "Slottica Casino PL – Bonus 300% + 30 Darmowych Spinów",
       "seo_description": "Slottica Casino: pakiet powitalny 300% + 30 FS, bonus do 87 zł za aplikację, automaty, kasyno na żywo, sport i turnieje. Licencja Curaçao i szybkie logowanie.",
       "html_head": "<link rel=\"canonical\" href=\"https://slotticacasino1.pl/pl-pl/\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://slotticacasino1.pl/\" />\n<link rel=\"alternate\" hreflang=\"pl\" href=\"https://slotticacasino1.pl/\" />\n<link rel=\"alternate\" hreflang=\"pl-PL\" href=\"https://slotticacasino1.pl/pl-pl/\" />",
@@ -175,7 +175,7 @@
     "url": "/uploads/slottica-logo.svg"
   },
   "main_background_img": {
-    "url": "/uploads/slottica-casino-page-baner.webp"
+    "url": "/uploads/slottica-casino-login-page.webp"
   },
   "header_menu": [
     {
@@ -319,31 +319,31 @@
   "Bonuses": [
     {
       "link": "/play/",
-      "logo": "/uploads/31e155d59b7f6d26be4378dfddcb19ab.webp",
+      "logo": "/uploads/84b8bb6efb01f9fe942a68455c4a62db.webp",
       "name": "300% + 30 Darmowych Spinów",
       "Name": "300% + 30 Darmowych Spinów",
-      "logo_alt": "Weekly Bonus"
-    },
-    {
-      "link": "/play/",
-      "logo": "/uploads/c5741637ac2c319b7953cf7b8b4d8a3d.webp",
-      "name": "Do 87 zł za Aplikację",
-      "Name": "Do 87 zł za Aplikację",
-      "logo_alt": "Sport Bonus"
-    },
-    {
-      "link": "/play/",
-      "logo": "/uploads/85f7c06258af2a32384294eadea85dd1.webp",
-      "name": "25 FS za Bota Telegram",
-      "Name": "25 FS za Bota Telegram",
       "logo_alt": "Welcome Bonus"
     },
     {
       "link": "/play/",
-      "logo": "/uploads/22c2105fe50e3ff19cf7dcebe4fde551.webp",
+      "logo": "/uploads/ac7e9cfbff64af271c1b585bbbb96a1d.webp",
+      "name": "Do 87 zł za Aplikację",
+      "Name": "Do 87 zł za Aplikację",
+      "logo_alt": "Reload Bonus"
+    },
+    {
+      "link": "/play/",
+      "logo": "/uploads/ecc8727428ea72bf8a936a083ccaebe8.webp",
+      "name": "25 FS za Bota Telegram",
+      "Name": "25 FS za Bota Telegram",
+      "logo_alt": "Weekly Bonus"
+    },
+    {
+      "link": "/play/",
+      "logo": "/uploads/e8e32e9f5bba4b2b960098a8e5b37406.webp",
       "name": "220 zł za Poleconego Znajomego",
       "Name": "220 zł za Poleconego Znajomego",
-      "logo_alt": "Weekly Bonus"
+      "logo_alt": "Cashback Bonus"
     }
   ],
   "Reviews": null,
@@ -362,8 +362,8 @@
     }
   ],
   "url": "slotticacasino1.pl",
-  "_generated_at": "2026-12-08T22:09:08.564Z",
+  "_generated_at": "2026-12-08T22:10:25.038Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-08T22:09:09.231Z",
-  "_deploy_trigger": "65zpzm"
+  "_last_deploy": "2026-12-08T22:10:25.792Z",
+  "_deploy_trigger": "dv9ve"
 }
