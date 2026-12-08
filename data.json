@@ -36,31 +36,27 @@
       "slots": [
         {
           "link": "/play/",
-          "logo": "/uploads/a20abb7d701a3081c75b5e213e7ea182.webp",
-          "name": "Threefold the gold",
-          "Name": "Threefold the gold",
-          "logo_alt": "threefold the gold"
+          "logo": "/uploads/mega-don.webp",
+          "name": "Mega Don",
+          "Name": "Mega Don"
         },
         {
           "link": "/play/",
-          "logo": "/uploads/266f409efeba053bbeb20e8ae5943918.webp",
-          "name": "Sea of spirits",
-          "Name": "Sea of spirits",
-          "logo_alt": "sea of spirits"
+          "logo": "/uploads/captain-kraken-megaways.webp",
+          "name": "Captain kraken megaw",
+          "Name": "Captain kraken megaw"
         },
         {
           "link": "/play/",
-          "logo": "/uploads/2419013924fd9ce9a5741c6a80dee5d8.webp",
-          "name": "Wild wild pearls",
-          "Name": "Wild wild pearls",
-          "logo_alt": "wild wild pearls"
+          "logo": "/uploads/dazzle-me-megaways.webp",
+          "name": "Dazzle memega ways",
+          "Name": "Dazzle memega ways"
         },
         {
           "link": "/play/",
-          "logo": "/uploads/196b5b9d9619ba1a1c1d76d35442cddb.webp",
-          "name": "Crown of secret",
-          "Name": "Crown of secret",
-          "logo_alt": "crown of secret"
+          "logo": "/uploads/ice-fishing.webp",
+          "name": "Ice fishing",
+          "Name": "Ice fishing"
         }
       ],
       "bonuses": [
@@ -297,31 +293,27 @@
   "Slots": [
     {
       "link": "/play/",
-      "logo": "/uploads/a20abb7d701a3081c75b5e213e7ea182.webp",
-      "name": "Threefold the gold",
-      "Name": "Threefold the gold",
-      "logo_alt": "threefold the gold"
+      "logo": "/uploads/mega-don.webp",
+      "name": "Mega Don",
+      "Name": "Mega Don"
     },
     {
       "link": "/play/",
-      "logo": "/uploads/266f409efeba053bbeb20e8ae5943918.webp",
-      "name": "Sea of spirits",
-      "Name": "Sea of spirits",
-      "logo_alt": "sea of spirits"
+      "logo": "/uploads/captain-kraken-megaways.webp",
+      "name": "Captain kraken megaw",
+      "Name": "Captain kraken megaw"
     },
     {
       "link": "/play/",
-      "logo": "/uploads/2419013924fd9ce9a5741c6a80dee5d8.webp",
-      "name": "Wild wild pearls",
-      "Name": "Wild wild pearls",
-      "logo_alt": "wild wild pearls"
+      "logo": "/uploads/dazzle-me-megaways.webp",
+      "name": "Dazzle memega ways",
+      "Name": "Dazzle memega ways"
     },
     {
       "link": "/play/",
-      "logo": "/uploads/196b5b9d9619ba1a1c1d76d35442cddb.webp",
-      "name": "Crown of secret",
-      "Name": "Crown of secret",
-      "logo_alt": "crown of secret"
+      "logo": "/uploads/ice-fishing.webp",
+      "name": "Ice fishing",
+      "Name": "Ice fishing"
     }
   ],
   "Bonuses": [
@@ -370,8 +362,8 @@
     }
   ],
   "url": "slotticacasino1.pl",
-  "_generated_at": "2026-12-08T16:44:17.072Z",
+  "_generated_at": "2026-12-08T22:09:08.564Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-08T16:44:17.786Z",
-  "_deploy_trigger": "6wsah"
+  "_last_deploy": "2026-12-08T22:09:09.231Z",
+  "_deploy_trigger": "65zpzm"
 }
