@@ -24,14 +24,14 @@
       "heroBadge": "Slottica Casino – Turnieje i Loterie Codziennie",
       "ctaText": "Odbierz Bonus",
       "tagline": "300% + 30 DARMOWYCH SPINÓW",
-      "heroImage": "",
+      "heroImage": "/uploads/slottica-casino-page-baner.webp",
       "template": "homepage",
       "isHomepage": false,
       "order": 0,
       "lang": "pl-PL",
       "faqTitle": "FAQ – Najczęściej Zadawane Pytania",
       "popupText": "300% + 30 FS",
-      "popupLogo": "",
+      "popupLogo": "/uploads/slottica-logo.svg",
       "sections": null,
       "slots": [
         {
@@ -102,8 +102,10 @@
       "globalSlotSet": null,
       "globalReviewSet": null,
       "popup_text": "300% + 30 FS",
+      "popup_logo": "/uploads/slottica-logo.svg",
       "hero_title": "Slottica Casino",
       "hero_subtitle": "GRAJ, WYGRYWAJ, ODBIERAJ NAGRODY",
+      "hero_image": "/uploads/slottica-casino-page-baner.webp",
       "seo_title": "Slottica Casino PL – Bonus 300% + 30 Darmowych Spinów",
       "seo_description": "Slottica Casino: pakiet powitalny 300% + 30 FS, bonus do 87 zł za aplikację, automaty, kasyno na żywo, sport i turnieje. Licencja Curaçao i szybkie logowanie.",
       "html_head": "<link rel=\"canonical\" href=\"https://slotticacasino1.pl/pl-pl/\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://slotticacasino1.pl/\" />\n<link rel=\"alternate\" hreflang=\"pl\" href=\"https://slotticacasino1.pl/\" />\n<link rel=\"alternate\" hreflang=\"pl-PL\" href=\"https://slotticacasino1.pl/pl-pl/\" />",
@@ -170,9 +172,15 @@
   "color_highlight_text": "#1245FF",
   "color_main_btn_text": "#FFFFFF",
   "cta_background": "#2EC417",
-  "logo": null,
-  "popup_logo": null,
-  "main_background_img": null,
+  "logo": {
+    "url": "/uploads/slottica-logo.svg"
+  },
+  "popup_logo": {
+    "url": "/uploads/slottica-logo.svg"
+  },
+  "main_background_img": {
+    "url": "/uploads/slottica-casino-page-baner.webp"
+  },
   "header_menu": [
     {
       "link": "/play/",
@@ -362,8 +370,8 @@
     }
   ],
   "url": "slotticacasino1.pl",
-  "_generated_at": "2026-12-08T13:38:50.629Z",
+  "_generated_at": "2026-12-08T16:44:17.072Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-08T13:38:51.376Z",
-  "_deploy_trigger": "fzd3rc"
+  "_last_deploy": "2026-12-08T16:44:17.786Z",
+  "_deploy_trigger": "6wsah"
 }
