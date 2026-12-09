@@ -24,7 +24,7 @@
       "heroBadge": "Slottica Bonus – Bez Kodu Promocyjnego",
       "ctaText": "Odbierz Bonus",
       "tagline": "300% + 30 DARMOWYCH SPINÓW",
-      "heroImage": "/uploads/slottica-casino-bonus-page.webp",
+      "heroImage": "/uploads/slottica-bonus-page-baner-copy.webp",
       "template": "minimal",
       "isHomepage": false,
       "order": 0,
@@ -125,7 +125,7 @@
       "heroBadge": "Slottica Casino Login – Szybko i Bezpiecznie",
       "ctaText": "Zaloguj się",
       "tagline": "300% + 30 DARMOWYCH SPINÓW PO REJESTRACJI",
-      "heroImage": "/uploads/slottica-casino-page-baner.webp",
+      "heroImage": "/uploads/slottica-login-page-baner-copy.webp",
       "template": "minimal",
       "isHomepage": false,
       "order": 0,
@@ -226,7 +226,7 @@
       "heroBadge": "Slottica Casino – Turnieje i Loterie Codziennie",
       "ctaText": "Odbierz Bonus",
       "tagline": "300% + 30 DARMOWYCH SPINÓW",
-      "heroImage": "/uploads/slottica-home-page-baner.webp",
+      "heroImage": "/uploads/slottica-home-page-baner-copy.webp",
       "template": "homepage",
       "isHomepage": false,
       "order": 0,
@@ -303,7 +303,7 @@
       "popup_logo": "/uploads/slottica-logo.svg",
       "hero_title": "Slottica Casino",
       "hero_subtitle": "GRAJ, WYGRYWAJ, ODBIERAJ NAGRODY",
-      "hero_image": "/uploads/slottica-home-page-baner.webp",
+      "hero_image": "/uploads/slottica-home-page-baner-copy.webp",
       "seo_title": "Slottica Casino PL – Bonus 300% + 30 Darmowych Spinów",
       "seo_description": "Slottica Casino: pakiet powitalny 300% + 30 FS, bonus do 87zł za aplikację, automaty, kasyno na żywo, sport i turnieje. Licencja Curaçao i szybkie logowanie.",
       "html_head": "<meta name=\"google-site-verification\" content=\"1lPPSVjYNHtIQwX-M-VgA4Ci_nYprbO98kCTcHSTUZE\" />\n<link rel=\"canonical\" href=\"https://slotticacasino1.pl/pl-pl/\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://slotticacasino1.pl/\" />\n<link rel=\"alternate\" hreflang=\"pl\" href=\"https://slotticacasino1.pl/\" />\n<link rel=\"alternate\" hreflang=\"pl-PL\" href=\"https://slotticacasino1.pl/pl-pl/\" />",
@@ -363,11 +363,11 @@
   "subdomains": null,
   "accent_color": "#e8e8e8",
   "main_background": "#F5F5F5",
-  "secondary_background": "#c0deff",
+  "secondary_background": "#FFFFFF",
   "button_background": "#1245FF",
   "button_text_color": "#FFFFFF",
-  "text_color": "#000000",
-  "color_highlight_text": "#1245FF",
+  "text_color": "#1A1A1A",
+  "color_highlight_text": "#0A2A9E",
   "color_main_btn_text": "#FFFFFF",
   "cta_background": "#2EC417",
   "logo": {
@@ -377,7 +377,7 @@
     "url": "/uploads/slottica-logo.svg"
   },
   "main_background_img": {
-    "url": "/uploads/slottica-home-page-baner.webp"
+    "url": "/uploads/slottica-home-page-baner-copy.webp"
   },
   "header_menu": [
     {
@@ -570,8 +570,8 @@
     }
   ],
   "url": "slotticacasino1.pl",
-  "_generated_at": "2026-12-09T11:08:28.322Z",
+  "_generated_at": "2026-12-09T12:32:15.627Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-09T11:08:29.167Z",
-  "_deploy_trigger": "abunwn"
+  "_last_deploy": "2026-12-09T12:32:16.299Z",
+  "_deploy_trigger": "cvhhrk"
 }
