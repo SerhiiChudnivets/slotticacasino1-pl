@@ -3,6 +3,40 @@ import Head from 'next/head'
 import { renderSeoMarkup } from './seoMarkup'
 
 /**
+ * Внутрішні посилання в контенті (поле content з Постмаксу) → просте <a href="/шлях/">текст</a>.
+ * Внутрішнє = відносний шлях ("/games/", "#anchor") або повний URL на домен сайту
+ * ("https://site.com/games/" → "/games/"). Прибираються target, rel, class та інші атрибути.
+ * Посилання на інші сайти лишаються без змін.
+ */
+function cleanInternalLinks(html: string, siteUrl?: string): string {
+  if (!html || !/<a\b/i.test(html)) return html
+  const host = String(siteUrl || '')
+    .trim()
+    .replace(/^https?:\/\//i, '')
+    .replace(/^www\./i, '')
+    .replace(/[/?#].*$/, '')
+    .toLowerCase()
+
+  return html.replace(/<a\b([^>]*)>/gi, (tag, attrs: string) => {
+    const hrefMatch = attrs.match(/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i)
+    if (!hrefMatch) return tag
+    const href = (hrefMatch[1] ?? hrefMatch[2] ?? hrefMatch[3] ?? '').trim()
+
+    let path: string | null = null
+    if (/^\/(?!\/)/.test(href) || href.startsWith('#')) {
+      path = href
+    } else if (host) {
+      const abs = href.match(/^(?:https?:)?\/\/([^/?#]+)(.*)$/i)
+      const linkHost = abs ? abs[1].toLowerCase().replace(/^www\./, '').replace(/:\d+$/, '') : ''
+      if (abs && linkHost === host) path = abs[2] || '/'
+    }
+    if (path === null) return tag // посилання на інший сайт — без змін
+    if (!path.startsWith('/') && !path.startsWith('#')) path = `/${path}`
+    return `<a href="${path.replace(/"/g, '&quot;')}">`
+  })
+}
+
+/**
  * Ділить HTML-контент (поле content з Постмаксу) на <section> по H2:
  * кожен H2 верхнього рівня + усе до наступного H2 → <section>. Контент до першого H2 лишається як є.
  * H2, вкладені в інші блоки, не чіпаються. <section> без стилів — візуально нічого не змінюється.
@@ -182,7 +216,7 @@ const styles = `
 
   .container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
 
-  header {
+  .site-header {
     position: sticky; top: 0; z-index: 50;
     background: var(--secondary); backdrop-filter: blur(12px);
   }
@@ -258,12 +292,12 @@ const styles = `
     justify-content: center; max-width: 40rem;
   }
   .hero-badge {
-    display: inline-block; background: color-mix(in srgb, var(--primary) 40%, transparent);
-    color: var(--muted-foreground); padding: 0.25rem 1rem; border-radius: 9999px;
+    display: inline-block; background: rgba(0, 0, 0, 0.8);
+    color: var(--primary); padding: 0.25rem 1rem; border-radius: 9999px;
     font-size: 0.875rem; font-weight: 600; margin-bottom: 1rem; width: fit-content;
   }
   .hero-background {
-    background: #00000070; padding: 1.5rem; border-radius: 1rem; margin-bottom: 1rem;
+    background: rgba(0, 0, 0, 0.75); padding: 1.5rem; border-radius: 1rem; margin-bottom: 1rem;
   }
   .hero-title {
     font-size: 3.5rem; font-weight: 700; color: var(--primary);
@@ -276,7 +310,7 @@ const styles = `
 
   .faq-section { padding: 0 0 4rem 0; background: var(--background); }
   .faq-section .content-wrapper { line-height: unset; }
-  .faq-title { font-size: 2rem; font-weight: 700; color: var(--primary); text-align: center; }
+  .faq-title { line-height: 1.25; font-size: 2rem; font-weight: 700; color: var(--primary); text-align: center; }
   .faq-list { display: flex; flex-direction: column; gap: 1.5rem; }
   .faq-item {
     background: var(--card); border-radius: 1.75rem; padding: 1rem; cursor: pointer;
@@ -298,30 +332,33 @@ const styles = `
   .faq-toggle-icon svg { transition: transform 0.3s ease; }
   .faq-toggle-icon.open { transform: rotate(180deg); }
   .content-wrapper {
-    max-width: 56rem; margin: 0 auto; color: var(--foreground);
-    line-height: 1.8; font-size: 1.125rem;
+    max-width: none; margin: 0 auto; padding: 0 2rem; color: var(--foreground);
+    line-height: 1.5; font-size: 1rem;
   }
   .content-wrapper h1, .content-wrapper h2, .content-wrapper h3, .content-wrapper h4 {
-    color: var(--primary); margin: 2rem 0 1rem; font-weight: 700; text-align: center;
+    line-height: 1.25;
+    color: var(--primary); margin: 1.5rem 0 0.75rem; font-weight: 700; text-align: center;
   }
   .content-wrapper h1 { font-size: 2.5rem; }
   .content-wrapper h2 { font-size: 2rem; }
   .content-wrapper h3 { font-size: 1.5rem; }
   .content-wrapper p {
-    margin-bottom: 1.5rem; color: var(--muted-foreground);
-    line-height: 1.75rem; font-size: 1.125rem; font-weight: 200;
+    margin-bottom: 1rem; color: var(--muted-foreground);
+    line-height: 1.5; font-size: 1rem; font-weight: 200;
   }
   .content-wrapper a { color: var(--button-bg); text-decoration: underline; }
   .content-wrapper a:hover { opacity: 0.8; }
+  /* Внутрішня перелінковка — кольором заголовків */
+  .content-wrapper a[href^="/"], .content-wrapper a[href^="#"] { color: var(--primary); }
   .content-wrapper img {
     display: block; max-width: 100%; height: auto; object-fit: contain; border-radius: 0.5rem;
   }
   .content-wrapper ul, .content-wrapper ol {
-    margin: 1.5rem 0; padding-left: 2rem; color: var(--muted-foreground);
+    margin: 1rem 0; padding-left: 1.25rem; color: var(--muted-foreground);
   }
-  .content-wrapper li { margin-bottom: 0.5rem; }
+  .content-wrapper li { margin-bottom: 0.25rem; }
   .content-wrapper table {
-    width: 100%; border-collapse: separate; border-spacing: 0; margin: 1.5rem 0;
+    width: 100%; border-collapse: separate; border-spacing: 0; margin: 1rem 0;
     background: var(--background); border-radius: 10px; overflow: hidden;
   }
   .content-wrapper thead th {
@@ -343,7 +380,7 @@ const styles = `
     margin: 1.5rem 0; font-style: italic; color: var(--muted-foreground);
   }
 
-  footer {
+  .site-footer {
     background: var(--secondary); border-top: 1px solid var(--border); padding: 2rem 0 7rem 0;
   }
   .footer-content { display: flex; flex-direction: column; gap: 1.5rem; }
@@ -411,13 +448,22 @@ const styles = `
   }
   .btn-close:hover { color: var(--foreground); }
 
+  /* Mobile: side paddings halved */
+  @media (max-width: 768px) {
+    .container { padding: 0 0.5rem; }
+    .slots-grid, .bonuses-grid, .content-wrapper { padding: 0 1rem; }
+    .hero-background { padding: 1.5rem 0.75rem; }
+    .slider-btn-left { left: -0.5rem; }
+    .slider-btn-right { right: -0.5rem; }
+  }
+
   @media (max-width: 768px) {
     html, body { overflow-x: hidden; }
-    header {
+    .site-header {
       position: fixed; top: 0; left: 0; right: 0;
       backdrop-filter: none; z-index: 6000;
     }
-    header + * { margin-top: 150px; }
+    .site-header + * { margin-top: 150px; }
     .header-content {
       position: relative; flex-direction: column; justify-content: center;
       gap: 0.75rem; padding: 1rem 3.25rem 1rem;
@@ -454,7 +500,7 @@ const styles = `
       background: transparent; border: 0; border-radius: 0; box-shadow: none;
       opacity: 1; visibility: visible; transform: none;
     }
-    .hero-section { padding: 2rem; }
+    .hero-section { padding: 2rem 1rem; }
     .hero-title { font-size: 2.5rem; }
     .popup-content { padding: 1rem 0; }
     .popup-content .logo-image { height: 30px; }
@@ -720,7 +766,7 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
       <style dangerouslySetInnerHTML={{ __html: styles }} />
 
       <div>
-        <header>
+        <header className="site-header">
           <div className="container">
             <div className="header-content">
               <div className="logo">
@@ -830,7 +876,7 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
         {processedContent && (
           <section className="content-section">
             <div className="container">
-              <div className="content-wrapper" dangerouslySetInnerHTML={{ __html: wrapH2Sections(processedContent) }} />
+              <div className="content-wrapper" dangerouslySetInnerHTML={{ __html: wrapH2Sections(cleanInternalLinks(processedContent, data.url || data.name)) }} />
             </div>
           </section>
         )}
@@ -865,7 +911,7 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
 
         </main>
 
-        <footer>
+        <footer className="site-footer">
           <div className="container">
             <div className="footer-content">
               <div className="footer-top">
