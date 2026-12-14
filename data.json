@@ -368,7 +368,7 @@
   "button_background": "#1245FF",
   "button_text_color": "#FFFFFF",
   "text_color": "#1A1A1A",
-  "color_highlight_text": "#0A2A9E",
+  "color_highlight_text": "#4368F2",
   "color_main_btn_text": "#FFFFFF",
   "cta_background": "#2EC417",
   "logo": {
@@ -571,8 +571,8 @@
     }
   ],
   "url": "slotticacasino1.pl",
-  "_generated_at": "2026-12-14T16:34:39.472Z",
+  "_generated_at": "2026-12-14T19:01:05.657Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-14T16:34:40.225Z",
-  "_deploy_trigger": "fjb0rk"
+  "_last_deploy": "2026-12-14T19:01:07.411Z",
+  "_deploy_trigger": "sm2j9r"
 }
