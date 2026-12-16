@@ -59,14 +59,14 @@ const getMediaAlt = (media?: MediaFile | null, fallback = '') => {
 }
 
 const styles = `
-  .default-template {
+  .xz1purzs0m0n {
     font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
     background: #1a1a2e;
     color: #f5f5f5;
     min-height: 100vh;
   }
 
-  .default-header {
+  .us8iqujjciqt {
     background: rgba(26, 26, 46, 0.95);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid #2a2a4a;
@@ -76,7 +76,7 @@ const styles = `
     z-index: 100;
   }
 
-  .default-header-inner {
+  .aa1wxidn8z52 {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 1rem;
@@ -85,36 +85,36 @@ const styles = `
     align-items: center;
   }
 
-  .default-logo {
+  .oi8utvohnbij {
     font-size: 1.5rem;
     font-weight: 700;
     color: #ffd700;
     text-decoration: none;
   }
 
-  .default-nav {
+  .rksnvm5mo0b6 {
     display: flex;
     gap: 1.5rem;
   }
 
-  .default-nav a {
+  .rksnvm5mo0b6 a {
     color: #a0a0a0;
     text-decoration: none;
     transition: color 0.3s;
   }
 
-  .default-nav a:hover {
+  .rksnvm5mo0b6 a:hover {
     color: #ffd700;
   }
 
-  .default-hero {
+  .j7kgk0zdctt5 {
     padding: 4rem 1rem;
     text-align: center;
     background: linear-gradient(180deg, #2a2a4a 0%, #1a1a2e 100%);
     position: relative;
   }
 
-  .default-hero-bg {
+  .q2hwaqq5jrej {
     position: absolute;
     inset: 0;
     background-size: cover;
@@ -122,25 +122,25 @@ const styles = `
     opacity: 0.2;
   }
 
-  .default-hero-content {
+  .uxel01ca89y0 {
     position: relative;
     max-width: 800px;
     margin: 0 auto;
   }
 
-  .default-hero h1 {
+  .j7kgk0zdctt5 h1 {
     font-size: 3rem;
     color: #ffd700;
     margin-bottom: 1rem;
   }
 
-  .default-hero p {
+  .j7kgk0zdctt5 p {
     font-size: 1.25rem;
     color: #a0a0a0;
     margin-bottom: 2rem;
   }
 
-  .default-btn {
+  .vuoof7g72gvk {
     display: inline-block;
     background: #ffd700;
     color: #1a1a2e;
@@ -151,71 +151,71 @@ const styles = `
     transition: transform 0.3s, opacity 0.3s;
   }
 
-  .default-btn:hover {
+  .vuoof7g72gvk:hover {
     transform: translateY(-2px);
     opacity: 0.9;
   }
 
-  .default-content {
+  .inxhm8mcmjkx {
     max-width: 900px;
     margin: 0 auto;
     padding: 3rem 1rem;
   }
 
-  .default-content h1, .default-content h2, .default-content h3 {
+  .inxhm8mcmjkx h1, .inxhm8mcmjkx h2, .inxhm8mcmjkx h3 {
     color: #ffd700;
     margin: 2rem 0 1rem;
   }
 
-  .default-content p {
+  .inxhm8mcmjkx p {
     color: #c0c0c0;
     line-height: 1.8;
     margin-bottom: 1.5rem;
   }
 
-  .default-content a {
+  .inxhm8mcmjkx a {
     color: #ffd700;
   }
 
-  .default-section {
+  .x4vfj1nfrcwz {
     padding: 3rem 1rem;
     max-width: 1200px;
     margin: 0 auto;
   }
 
-  .default-section-grid {
+  .n8u20ktxo497 {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
     align-items: center;
   }
 
-  .default-section-grid.reverse {
+  .n8u20ktxo497.e7v6fifbufys {
     direction: rtl;
   }
 
-  .default-section-grid.reverse > * {
+  .n8u20ktxo497.e7v6fifbufys > * {
     direction: ltr;
   }
 
-  .default-section h2 {
+  .x4vfj1nfrcwz h2 {
     font-size: 2rem;
     color: #ffd700;
     margin-bottom: 1rem;
   }
 
-  .default-section p {
+  .x4vfj1nfrcwz p {
     color: #a0a0a0;
     line-height: 1.8;
   }
 
-  .default-section img {
+  .x4vfj1nfrcwz img {
     width: 100%;
     border-radius: 12px;
     box-shadow: 0 10px 40px rgba(0,0,0,0.3);
   }
 
-  .default-footer {
+  .zlt519baz6hn {
     background: #0f0f1a;
     border-top: 1px solid #2a2a4a;
     padding: 2rem 1rem;
@@ -223,20 +223,20 @@ const styles = `
     color: #606060;
   }
 
-  .default-faq {
+  .t4wbg7gxjrdz {
     max-width: 900px;
     margin: 0 auto;
     padding: 3rem 1rem;
   }
 
-  .default-faq h2 {
+  .t4wbg7gxjrdz h2 {
     font-size: 2rem;
     color: #ffd700;
     margin-bottom: 2rem;
     text-align: center;
   }
 
-  .default-faq-item {
+  .p0dc5b38gya5 {
     background: #1e1e3a;
     border: 1px solid #2a2a4a;
     border-radius: 8px;
@@ -244,22 +244,22 @@ const styles = `
     padding: 1.25rem 1.5rem;
   }
 
-  .default-faq-question {
+  .t7qikhxhi77a {
     font-size: 1.125rem;
     font-weight: 600;
     color: #ffd700;
     margin-bottom: 0.75rem;
   }
 
-  .default-faq-answer {
+  .e8drbc2mb2lm {
     color: #a0a0a0;
     line-height: 1.7;
   }
 
   @media (max-width: 768px) {
-    .default-hero h1 { font-size: 2rem; }
-    .default-section-grid { grid-template-columns: 1fr; }
-    .default-nav { display: none; }
+    .j7kgk0zdctt5 h1 { font-size: 2rem; }
+    .n8u20ktxo497 { grid-template-columns: 1fr; }
+    .rksnvm5mo0b6 { display: none; }
   }
 `
 
@@ -267,15 +267,15 @@ export default function DefaultTemplate({ page, site }: { page: PageData; site: 
   const siteName = site.site_name || site.name
 
   return (
-    <div className="default-template">
+    <div className="xz1purzs0m0n">
       <style dangerouslySetInnerHTML={{ __html: styles }} />
 
-      <header className="default-header">
-        <div className="default-header-inner">
-          <a href="/" className="default-logo">
+      <header className="us8iqujjciqt">
+        <div className="aa1wxidn8z52">
+          <a href="/" className="oi8utvohnbij">
             {site.logo?.url ? <img src={site.logo.url} alt={getMediaAlt(site.logo, siteName)} style={{height: '40px'}} /> : siteName}
           </a>
-          <nav className="default-nav">
+          <nav className="rksnvm5mo0b6">
             <a href="/">Home</a>
             {site.pages?.map((p, i) => (
               <a key={i} href={`/${p.slug}`}>{p.title}</a>
@@ -284,32 +284,32 @@ export default function DefaultTemplate({ page, site }: { page: PageData; site: 
         </div>
       </header>
 
-      <section className="default-hero">
+      <section className="j7kgk0zdctt5">
         {page.hero_image?.url && (
-          <div className="default-hero-bg" style={{ backgroundImage: `url(${page.hero_image.url})` }} />
+          <div className="q2hwaqq5jrej" style={{ backgroundImage: `url(${page.hero_image.url})` }} />
         )}
-        <div className="default-hero-content">
+        <div className="uxel01ca89y0">
           {page.hero_badge && <span style={{background: 'rgba(255,215,0,0.2)', color: '#ffd700', padding: '0.25rem 1rem', borderRadius: '20px', fontSize: '0.875rem'}}>{page.hero_badge}</span>}
           <h1>{page.hero_title || page.title}</h1>
           {page.hero_subtitle && <p>{page.hero_subtitle}</p>}
           {page.cta_text && page.cta_link && (
-            <a href={page.cta_link} className="default-btn">{page.cta_text}</a>
+            <a href={page.cta_link} className="vuoof7g72gvk">{page.cta_text}</a>
           )}
         </div>
       </section>
 
       {page.content && (
-        <div className="default-content" dangerouslySetInnerHTML={{ __html: page.content }} />
+        <div className="inxhm8mcmjkx" dangerouslySetInnerHTML={{ __html: page.content }} />
       )}
 
       {page.sections?.map((section, index) => (
-        <section key={section.id || index} className="default-section">
-          <div className={`default-section-grid ${section.layout === 'text-right' ? 'reverse' : ''}`}>
+        <section key={section.id || index} className="x4vfj1nfrcwz">
+          <div className={`n8u20ktxo497 ${section.layout === 'text-right' ? 'e7v6fifbufys' : ''}`}>
             <div>
               {section.heading && <h2>{section.heading}</h2>}
               {section.text && <div dangerouslySetInnerHTML={{ __html: section.text }} />}
               {section.cta_text && section.cta_link && (
-                <a href={section.cta_link} className="default-btn" style={{marginTop: '1rem'}}>{section.cta_text}</a>
+                <a href={section.cta_link} className="vuoof7g72gvk" style={{marginTop: '1rem'}}>{section.cta_text}</a>
               )}
             </div>
             {section.image?.url && (
@@ -322,18 +322,18 @@ export default function DefaultTemplate({ page, site }: { page: PageData; site: 
       ))}
 
       {page.FAQ && page.FAQ.length > 0 && (
-        <div className="default-faq">
+        <div className="t4wbg7gxjrdz">
           {page.faq_title && <h2>{page.faq_title}</h2>}
           {page.FAQ.map((item, index) => (
-            <div key={item.id || index} className="default-faq-item">
-              <div className="default-faq-question">{item.question}</div>
-              <div className="default-faq-answer">{item.answer}</div>
+            <div key={item.id || index} className="p0dc5b38gya5">
+              <div className="t7qikhxhi77a">{item.question}</div>
+              <div className="e8drbc2mb2lm">{item.answer}</div>
             </div>
           ))}
         </div>
       )}
 
-      <footer className="default-footer">
+      <footer className="zlt519baz6hn">
         {site.footer_text || `© ${new Date().getFullYear()} ${siteName}. All rights reserved.`}
       </footer>
     </div>

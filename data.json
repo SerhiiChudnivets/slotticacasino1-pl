@@ -344,7 +344,7 @@
   },
   "seo_description": "Slottica Casino: pakiet powitalny 300% + 30 FS, bonus do 87zł za aplikację, automaty, kasyno na żywo, sport i turnieje. Licencja Curaçao i szybkie logowanie.",
   "redirect_site": null,
-  "class_salt": null,
+  "class_salt": "d7d6356c82b3828d0d29e6557604bf5c",
   "hero_title": "Slottica Casino",
   "hero_subtitle": "GRAJ, WYGRYWAJ, ODBIERAJ NAGRODY",
   "hero_badge": "Slottica Casino – Turnieje i Loterie Codziennie",
@@ -363,14 +363,14 @@
   "home_name": "Slottica Casino",
   "subdomains": null,
   "accent_color": "#e8e8e8",
-  "main_background": "#F5F5F5",
-  "secondary_background": "#FFFFFF",
-  "button_background": "#1245FF",
-  "button_text_color": "#FFFFFF",
-  "text_color": "#1A1A1A",
-  "color_highlight_text": "#4368F2",
-  "color_main_btn_text": "#FFFFFF",
-  "cta_background": "#2EC417",
+  "main_background": "#eef3ff",
+  "secondary_background": "#c3d6ff",
+  "button_background": "#1245ff",
+  "button_text_color": "#ffffff",
+  "text_color": "#000000",
+  "color_highlight_text": "#0b2fd9",
+  "color_main_btn_text": "#ffffff",
+  "cta_background": "#1fa80f",
   "logo": {
     "url": "/uploads/slottica-logo.svg"
   },
@@ -571,8 +571,8 @@
     }
   ],
   "url": "slotticacasino1.pl",
-  "_generated_at": "2026-12-14T19:01:05.657Z",
+  "_generated_at": "2026-12-16T14:10:44.971Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-14T19:01:07.411Z",
-  "_deploy_trigger": "sm2j9r"
+  "_last_deploy": "2026-12-16T14:10:45.900Z",
+  "_deploy_trigger": "oyy52"
 }
